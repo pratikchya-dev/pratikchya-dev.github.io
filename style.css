@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+/* HERO SECTION */
+.hero {
+  height: 100vh;
+  background: linear-gradient(to right, #000000aa, #000000aa),
+              url('https://images.unsplash.com/photo-1502877338535-766e1452684a');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: red;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+
+/* CAR SECTION */
+.cars {
+  padding: 50px;
+  text-align: center;
+}
+
+.car-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.car {
+  width: 250px;
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.car img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.car h3 {
+  margin: 10px 0;
+}
+
+.car p {
+  color: gray;
+}
+
+.car button {
+  padding: 8px 15px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+/* CONTACT SECTION */
+.contact {
+  padding: 50px;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+.contact input,
+.contact textarea {
+  width: 300px;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.contact textarea {
+  height: 100px;
+}
+
+.contact button {
+  padding: 10px 20px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
